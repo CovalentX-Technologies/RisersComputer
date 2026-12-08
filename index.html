@@ -1,0 +1,2163 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Risers Computer Institute near Ram Mandir Railway Station, Goregaon West, Mumbai. Industry-ready practical training in Tally Prime with GST, Full Stack Web Development, Python, Data Analytics, Advanced Excel, Graphic Design, Video Editing, Digital Marketing & MS-CIT." />
+  <meta name="keywords" content="Risers Computer Institute, Computer Classes in Goregaon West, Computer Institute near Ram Mandir Station, Tally Prime GST Course Goregaon, Full Stack Web Development Mumbai, Python Data Science Goregaon, Graphic Design Course Mumbai" />
+  <meta name="author" content="Risers Computer Institute" />
+  <title>RISERS COMPUTER INSTITUTE | Best IT & Computer Training in Ram Mandir, Goregaon West</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brandNavy: {
+              50: '#EEF4FB',
+              100: '#D6E4F5',
+              200: '#ADC9EB',
+              300: '#7CA8DE',
+              400: '#4A82CA',
+              500: '#1D5BA6',
+              600: '#0E3B75',
+              700: '#062B5B',
+              800: '#052044',
+              900: '#0A192F',
+              950: '#060F1D',
+            },
+            brandOrange: {
+              50: '#FFF6EB',
+              100: '#FFE8CC',
+              200: '#FFCE99',
+              300: '#FFB066',
+              400: '#FF9433',
+              500: '#F77F00',
+              600: '#D96B00',
+              700: '#B35500',
+            }
+          },
+          boxShadow: {
+            'premium': '0 20px 50px -12px rgba(6, 43, 91, 0.14)',
+            'orange-glow': '0 10px 30px -5px rgba(247, 127, 0, 0.4)',
+            'navy-glow': '0 15px 35px -8px rgba(6, 43, 91, 0.35)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ==========================================================================
+       CUSTOM DESIGN SYSTEM & ANIMATIONS — RISERS COMPUTER INSTITUTE
+       ========================================================================== */
+    :root {
+      --navy-primary: #062B5B;
+      --navy-dark: #0A192F;
+      --navy-mid: #0E3B75;
+      --orange-primary: #F77F00;
+      --orange-bright: #FF8C1A;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Subtle Tech Grid Background Pattern */
+    .tech-grid-bg {
+      background-image: 
+        linear-gradient(to right, rgba(6, 43, 91, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(6, 43, 91, 0.04) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    .dark .tech-grid-bg {
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    /* Hero Gradient Mesh */
+    .hero-mesh {
+      background:
+        radial-gradient(circle at 88% 18%, rgba(247, 127, 0, 0.12) 0%, transparent 42%),
+        radial-gradient(circle at 12% 82%, rgba(14, 59, 117, 0.12) 0%, transparent 48%);
+    }
+
+    .dark .hero-mesh {
+      background:
+        radial-gradient(circle at 88% 18%, rgba(247, 127, 0, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 10% 80%, rgba(29, 91, 166, 0.22) 0%, transparent 50%);
+    }
+
+    /* Glassmorphism Navigation */
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .dark .glass-nav {
+      background: rgba(10, 25, 47, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    /* Brand Logo Drag Protection */
+    .brand-asset-protected {
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    /* Smooth Floating Animation */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .animate-float-slow {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+
+    /* Pulse Ring for Live Admissions & Floating WhatsApp */
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.75; }
+      70% { transform: scale(1.32); opacity: 0; }
+      100% { transform: scale(1.32); opacity: 0; }
+    }
+    .pulse-ring::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: inherit;
+      z-index: -1;
+      animation: pulseRing 2.2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    }
+
+    /* Scroll Reveal Utility */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-on-scroll.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 9px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    .dark ::-webkit-scrollbar-track {
+      background: #060f1d;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #0E3B75;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #F77F00;
+    }
+
+    /* Accordion Transition */
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+    }
+    .faq-item.active .faq-content {
+      max-height: 420px;
+    }
+    .faq-item.active .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Modal Backdrop Animation */
+    .modal-backdrop {
+      transition: opacity 0.25s ease;
+    }
+    .modal-panel {
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease;
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 dark:bg-brandNavy-950 dark:text-slate-100 transition-colors duration-300 antialiased selection:bg-brandOrange-500 selection:text-white">
+
+  <!-- ==========================================================================
+       1. TOP ANNOUNCEMENT & LOCATION BAR
+       ========================================================================== -->
+  <div class="bg-brandNavy-700 dark:bg-brandNavy-900 text-white text-xs sm:text-sm border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-1">
+        <span class="inline-flex items-center gap-1.5 font-medium text-slate-100">
+          <i class="fa-solid fa-location-dot text-brandOrange-400"></i>
+          <span>2 Mins Walk from Ram Mandir Station, Goregaon (W), Mumbai</span>
+        </span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-slate-200">
+          <i class="fa-regular fa-clock text-brandOrange-400"></i>
+          <span>Mon – Sat: 7:00 AM to 9:30 PM | Special Sunday Batches</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-4 ml-auto sm:ml-0">
+        <a href="tel:+919820451290" class="inline-flex items-center gap-1.5 font-semibold text-brandOrange-300 hover:text-white transition">
+          <i class="fa-solid fa-phone-volume"></i>
+          <span>+91 98204 51290</span>
+        </a>
+        <span class="hidden sm:inline-block px-2.5 py-0.5 rounded-full bg-brandOrange-500/20 border border-brandOrange-400/40 text-brandOrange-300 text-xs font-semibold">
+          2026–27 Admissions Open
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       2. STICKY GLASSMORPHISM NAVIGATION BAR
+       ========================================================================== -->
+  <header id="mainHeader" class="sticky top-0 z-40 glass-nav border-b border-slate-200/80 dark:border-slate-800/80 shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Brand Logo (Custom SVG matching uploaded logo + image fallback) -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none" aria-label="Risers Computer Institute Home" oncontextmenu="return false;">
+          <div class="relative flex items-center">
+            <!-- Uploaded logo fallback check + crisp SVG rendering -->
+            <img src="logo.jpeg" alt="Risers Computer Institute Logo" draggable="false"
+                 class="hidden h-12 w-auto object-contain rounded-lg brand-asset-protected"
+                 onload="this.classList.remove('hidden'); this.nextElementSibling.classList.add('hidden');"
+                 onerror="this.classList.add('hidden');" />
+            
+            <!-- Precision Vector Recreation of the RISERS COMPUTER INSTITUTE Logo -->
+            <svg class="h-12 sm:h-14 w-auto brand-asset-protected transition-transform duration-300 group-hover:scale-[1.02]" viewBox="0 0 360 112" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Risers Computer Institute">
+              <!-- Digital Pixel Squares on the Left -->
+              <rect x="26" y="34" width="11" height="11" rx="1.5" fill="#F77F00"/>
+              <rect x="41" y="25" width="12" height="12" rx="1.5" fill="#0E3B75" class="dark:fill-sky-400"/>
+              <rect x="17" y="49" width="10" height="10" rx="1.5" fill="#FF9433"/>
+              <rect x="33" y="49" width="12" height="12" rx="1.5" fill="#062B5B" class="dark:fill-sky-300"/>
+              <rect x="28" y="65" width="10" height="10" rx="1.5" fill="#062B5B" class="dark:fill-sky-400"/>
+
+              <!-- Laptop Base & Screen Stem integrated into 'R' -->
+              <path d="M12 84H80C83 84 85 86 85 89H8C8 86 10 84 12 84Z" fill="#062B5B" class="dark:fill-white"/>
+              <path d="M36 84L52 54L60 56L44 84H36Z" fill="#062B5B" class="dark:fill-white"/>
+
+              <!-- Stylized 'R' Body -->
+              <path d="M46 20H88C105 20 116 29 116 43C116 54 109 62 98 65L118 89H98L81 67H66L55 56H86C94 56 99 51 99 44C99 37 94 33 86 33H54C48 33 46 27 46 20Z" fill="#062B5B" class="dark:fill-white"/>
+
+              <!-- Upward Sweeping Orange Growth Arrow piercing through 'R' -->
+              <path d="M52 56C78 49 102 36 121 17L113 11L142 4L136 33L128 26C108 46 82 58 51 62L52 56Z" fill="#F77F00"/>
+
+              <!-- 'I' -->
+              <rect x="132" y="34" width="16" height="55" rx="3" fill="#062B5B" class="dark:fill-white"/>
+
+              <!-- 'S' -->
+              <path d="M198 46H173C170 46 168 47.5 168 49.5C168 51.5 170 53 174 53H189C201 53 208 59 208 70C208 82 199 89 185 89H156V77H184C189 77 192 75 192 72C192 69 189 67 184 67H170C158 67 152 60 152 50C152 39 160 34 173 34H198V46Z" fill="#062B5B" class="dark:fill-white"/>
+
+              <!-- 'E' with Vibrant Orange Middle Bar -->
+              <path d="M216 34H260V46H232V77H260V89H216V34Z" fill="#062B5B" class="dark:fill-white"/>
+              <rect x="234" y="56" width="23" height="11" rx="2" fill="#F77F00"/>
+
+              <!-- 'R' -->
+              <path d="M268 34H297C310 34 318 41 318 52C318 60 313 66 305 68L319 89H301L289 70H284V89H268V34ZM284 46V58H295C300 58 303 56 303 52C303 48 300 46 295 46H284Z" fill="#062B5B" class="dark:fill-white"/>
+
+              <!-- 'S' -->
+              <path d="M356 46H337C334 46 332 47.5 332 49.5C332 51.5 334 53 338 53H347C356 53 360 59 360 70C360 82 352 89 340 89H322V77H339C343 77 345 75 345 72C345 69 343 67 339 67H331C323 67 319 60 319 50C319 39 326 34 337 34H356V46Z" fill="#062B5B" class="dark:fill-white"/>
+
+              <!-- Tagline with Flanking Lines: COMPUTER INSTITUTE -->
+              <line x1="12" y1="102" x2="46" y2="102" stroke="#062B5B" stroke-width="2.2" stroke-linecap="round" class="dark:stroke-slate-300"/>
+              <text x="184" y="106" text-anchor="middle" fill="#062B5B" class="dark:fill-slate-200" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="700" font-size="13" letter-spacing="4.8">COMPUTER INSTITUTE</text>
+              <line x1="322" y1="102" x2="356" y2="102" stroke="#062B5B" stroke-width="2.2" stroke-linecap="round" class="dark:stroke-slate-300"/>
+            </svg>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-1 xl:gap-2" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-brandOrange-500 dark:hover:text-brandOrange-400 transition">Home</a>
+          <a href="#courses" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-brandOrange-500 dark:hover:text-brandOrange-400 transition">Courses</a>
+          <a href="#why-risers" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-brandOrange-500 dark:hover:text-brandOrange-400 transition">Why Risers</a>
+          <a href="#verify-portal" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-brandOrange-500 dark:hover:text-brandOrange-400 transition">Verify ID</a>
+          <a href="#campus-reviews" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-brandOrange-500 dark:hover:text-brandOrange-400 transition">Lab & Reviews</a>
+          <a href="#faq" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-brandOrange-500 dark:hover:text-brandOrange-400 transition">FAQ</a>
+          <a href="#contact" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-brandOrange-500 dark:hover:text-brandOrange-400 transition">Contact</a>
+        </nav>
+
+        <!-- Right Controls: Dark/Light Switcher, Demo CTA & Mobile Menu Toggle -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <!-- Theme Toggle Button -->
+          <button id="themeToggleBtn" type="button" aria-label="Toggle Dark or Light Mode"
+                  class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-brandNavy-800 text-brandNavy-700 dark:text-brandOrange-400 hover:border-brandOrange-500 transition shadow-sm">
+            <i id="themeIconSun" class="fa-solid fa-sun hidden text-base"></i>
+            <i id="themeIconMoon" class="fa-solid fa-moon text-base"></i>
+          </button>
+
+          <!-- Primary CTA Button -->
+          <button type="button" onclick="openDemoModal('Free Demo Class')"
+                  class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brandOrange-500 hover:bg-brandOrange-600 text-white font-semibold text-sm shadow-orange-glow transition transform hover:-translate-y-0.5 active:translate-y-0">
+            <i class="fa-solid fa-calendar-check"></i>
+            <span>Book Free Demo</span>
+          </button>
+
+          <!-- Mobile Hamburger Button -->
+          <button id="mobileMenuBtn" type="button" aria-label="Open Navigation Menu" aria-expanded="false"
+                  class="lg:hidden p-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-brandNavy-800 text-brandNavy-700 dark:text-white hover:bg-slate-100 dark:hover:bg-brandNavy-700 transition">
+            <i id="mobileMenuIcon" class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenuDrawer" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-brandNavy-900 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+      <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-brandNavy-50 dark:hover:bg-brandNavy-800">Home</a>
+      <a href="#courses" class="mobile-nav-link block px-4 py-3 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-brandNavy-50 dark:hover:bg-brandNavy-800">Job-Ready Courses</a>
+      <a href="#why-risers" class="mobile-nav-link block px-4 py-3 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-brandNavy-50 dark:hover:bg-brandNavy-800">Why Choose Risers</a>
+      <a href="#verify-portal" class="mobile-nav-link block px-4 py-3 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-brandNavy-50 dark:hover:bg-brandNavy-800">Certificate Verification & Schedule</a>
+      <a href="#campus-reviews" class="mobile-nav-link block px-4 py-3 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-brandNavy-50 dark:hover:bg-brandNavy-800">Computer Lab & Student Reviews</a>
+      <a href="#faq" class="mobile-nav-link block px-4 py-3 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-brandNavy-50 dark:hover:bg-brandNavy-800">Student FAQ</a>
+      <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-brandNavy-50 dark:hover:bg-brandNavy-800">Location & Contact</a>
+      <div class="pt-3 grid grid-cols-2 gap-3">
+        <button type="button" onclick="openDemoModal('Free Demo Class')"
+                class="w-full py-3 px-4 rounded-xl bg-brandOrange-500 text-white font-semibold text-sm text-center shadow-md">
+          Book Free Demo
+        </button>
+        <a href="tel:+919820451290"
+           class="w-full py-3 px-4 rounded-xl bg-brandNavy-700 text-white font-semibold text-sm text-center shadow-md">
+          <i class="fa-solid fa-phone mr-1"></i> Call Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       3. HERO SECTION WITH INTERACTIVE COURSE FINDER & QUICK DEMO CARD
+       ========================================================================== -->
+  <section id="home" class="relative overflow-hidden tech-grid-bg hero-mesh pt-10 pb-16 sm:pt-14 sm:pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Column: High-Impact Headline & Trust Signals -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white dark:bg-brandNavy-800/90 border border-brandNavy-200 dark:border-brandNavy-700 shadow-sm">
+            <span class="flex h-2.5 w-2.5 rounded-full bg-brandOrange-500 animate-ping"></span>
+            <span class="text-xs sm:text-sm font-bold tracking-wide text-brandNavy-700 dark:text-brandOrange-300 uppercase">
+              Goregaon West's Premier Practical IT & Skill Academy
+            </span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-[3.35rem] font-extrabold text-brandNavy-700 dark:text-white leading-[1.14] tracking-tight">
+            Rise Above the Crowd with
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-brandOrange-500 via-brandOrange-400 to-amber-500">
+              Job-Ready Computer Skills
+            </span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
+            Welcome to <strong class="text-brandNavy-700 dark:text-white">Risers Computer Institute</strong> at <strong class="text-brandNavy-700 dark:text-brandOrange-300">Ram Mandir, Goregaon West</strong>. Master Accounting, Programming, Web Development, Data Analytics & Creative Design through 100% hands-on lab sessions, live industry projects, and dedicated placement mentorship.
+          </p>
+
+          <!-- Primary & Secondary Hero CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <button type="button" onclick="openDemoModal('Free Trial Lecture')"
+                    class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-brandOrange-500 hover:bg-brandOrange-600 text-white font-bold text-base shadow-orange-glow transition transform hover:-translate-y-0.5">
+              <span>Book Your Free Demo Class</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <a href="#courses"
+               class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-brandNavy-700 hover:bg-brandNavy-800 dark:bg-brandNavy-800 dark:hover:bg-brandNavy-700 text-white font-bold text-base shadow-navy-glow transition">
+              <i class="fa-solid fa-layer-group text-brandOrange-400"></i>
+              <span>Explore 25+ Courses</span>
+            </a>
+          </div>
+
+          <!-- Trust Badges Grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4">
+            <div class="p-3.5 rounded-2xl bg-white/90 dark:bg-brandNavy-900/90 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-brandNavy-50 dark:bg-brandNavy-800 text-brandNavy-700 dark:text-brandOrange-400 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-desktop text-lg"></i>
+              </div>
+              <div>
+                <p class="text-xs font-bold text-brandNavy-700 dark:text-white">1:1 Dedicated PC</p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400">100% Lab Practice</p>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-white/90 dark:bg-brandNavy-900/90 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-brandOrange-50 dark:bg-brandOrange-500/10 text-brandOrange-500 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-certificate text-lg"></i>
+              </div>
+              <div>
+                <p class="text-xs font-bold text-brandNavy-700 dark:text-white">QR Verified Cert.</p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400">ISO & Job Valid</p>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-white/90 dark:bg-brandNavy-900/90 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-brandNavy-50 dark:bg-brandNavy-800 text-brandNavy-700 dark:text-brandOrange-400 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-train-subway text-lg"></i>
+              </div>
+              <div>
+                <p class="text-xs font-bold text-brandNavy-700 dark:text-white">Ram Mandir Stn.</p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400">2 Mins Walking</p>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-white/90 dark:bg-brandNavy-900/90 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-brandOrange-50 dark:bg-brandOrange-500/10 text-brandOrange-500 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-briefcase text-lg"></i>
+              </div>
+              <div>
+                <p class="text-xs font-bold text-brandNavy-700 dark:text-white">100% Job Assist</p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400">Resume & Interviews</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Quick Career & Demo Admission Card -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-800 shadow-premium p-6 sm:p-8">
+            <!-- Top Accent Bar -->
+            <div class="absolute top-0 left-8 right-8 h-1.5 rounded-b-full bg-gradient-to-r from-brandNavy-700 via-brandOrange-500 to-brandNavy-700"></div>
+
+            <div class="flex items-center justify-between mb-5">
+              <div>
+                <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-brandOrange-50 dark:bg-brandOrange-500/15 text-brandOrange-600 dark:text-brandOrange-400 mb-1.5">
+                  LIMITED SEATS PER BATCH
+                </span>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-brandNavy-700 dark:text-white">
+                  Get Free Career Counseling
+                </h2>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-brandNavy-700 text-white flex items-center justify-center shadow-md shrink-0 animate-float-slow">
+                <i class="fa-solid fa-graduation-cap text-xl text-brandOrange-400"></i>
+              </div>
+            </div>
+
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mb-5">
+              Not sure which course fits your stream (10th, 12th, Commerce, IT, or Working Professional)? Book a free 1-on-1 counselor session + demo class at our Goregaon West center.
+            </p>
+
+            <form id="heroQuickForm" class="space-y-4" novalidate>
+              <div>
+                <label for="heroStudentName" class="block text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1">Student Full Name *</label>
+                <div class="relative">
+                  <i class="fa-regular fa-user absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                  <input id="heroStudentName" type="text" required placeholder="e.g., Rohan Sharma"
+                         class="w-full pl-10 pr-4 py-3 rounded-xl bg-slate-50 dark:bg-brandNavy-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-white focus:outline-none focus:border-brandOrange-500 transition" />
+                </div>
+              </div>
+
+              <div>
+                <label for="heroStudentPhone" class="block text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1">Mobile / WhatsApp Number *</label>
+                <div class="relative">
+                  <i class="fa-solid fa-phone absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                  <input id="heroStudentPhone" type="tel" required placeholder="e.g., 98204 51290"
+                         class="w-full pl-10 pr-4 py-3 rounded-xl bg-slate-50 dark:bg-brandNavy-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-white focus:outline-none focus:border-brandOrange-500 transition" />
+                </div>
+              </div>
+
+              <div>
+                <label for="heroCourseInterest" class="block text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1">Select Course Track *</label>
+                <div class="relative">
+                  <i class="fa-solid fa-laptop-code absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                  <select id="heroCourseInterest" required
+                          class="w-full pl-10 pr-4 py-3 rounded-xl bg-slate-50 dark:bg-brandNavy-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-white focus:outline-none focus:border-brandOrange-500 transition">
+                    <option value="Tally Prime + GST & Taxation">Tally Prime + GST & Taxation</option>
+                    <option value="Advanced Excel & Corporate MIS">Advanced Excel & Corporate MIS</option>
+                    <option value="Full Stack Web Development">Full Stack Web Development (MERN)</option>
+                    <option value="Python & Data Analytics">Python & Data Analytics</option>
+                    <option value="Graphic Design & Video Editing">Graphic Design & Video Editing</option>
+                    <option value="Digital Marketing & AI Tools">Digital Marketing & AI Tools</option>
+                    <option value="MS-CIT & Office Automation">MS-CIT & Office Automation</option>
+                    <option value="C, C++ & Core Java">C, C++ & Core Java Programming</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="submit"
+                      class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-brandNavy-700 to-brandNavy-600 hover:from-brandOrange-500 hover:to-brandOrange-600 text-white font-bold text-sm shadow-lg transition-all duration-300 flex items-center justify-center gap-2">
+                <span>Request Free Demo & Fee Brochure</span>
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+              </button>
+            </form>
+
+            <div class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <i class="fa-solid fa-shield-halved text-emerald-500"></i> Zero Spam Guarantee
+              </span>
+              <span class="font-semibold text-brandNavy-700 dark:text-brandOrange-300">
+                Easy Monthly EMI Available
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       4. ANIMATED IMPACT & INSTITUTE METRICS BAR
+       ========================================================================== -->
+  <section class="bg-brandNavy-700 dark:bg-brandNavy-900 border-y border-white/10 py-10 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 text-center">
+        <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+          <div class="text-3xl sm:text-4xl font-extrabold text-brandOrange-400 font-heading">
+            <span class="counter" data-target="100">0</span>%
+          </div>
+          <p class="text-sm sm:text-base font-semibold text-white mt-1">Practical Lab Training</p>
+          <p class="text-xs text-slate-300 mt-0.5">Individual PC for every student</p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+          <div class="text-3xl sm:text-4xl font-extrabold text-white font-heading">
+            <span class="counter" data-target="25">0</span>+
+          </div>
+          <p class="text-sm sm:text-base font-semibold text-brandOrange-300 mt-1">Career-Oriented Courses</p>
+          <p class="text-xs text-slate-300 mt-0.5">Updated for 2026–27 industry tools</p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+          <div class="text-3xl sm:text-4xl font-extrabold text-brandOrange-400 font-heading">
+            <span class="counter" data-target="12">0</span>
+          </div>
+          <p class="text-sm sm:text-base font-semibold text-white mt-1">Max Students / Batch</p>
+          <p class="text-xs text-slate-300 mt-0.5">Personal 1-on-1 mentor attention</p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+          <div class="text-3xl sm:text-4xl font-extrabold text-white font-heading">
+            <span class="counter" data-target="14">0</span> Hrs
+          </div>
+          <p class="text-sm sm:text-base font-semibold text-brandOrange-300 mt-1">Daily Flexible Lab Access</p>
+          <p class="text-xs text-slate-300 mt-0.5">7:00 AM to 9:30 PM at Ram Mandir</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. COMPREHENSIVE INTERACTIVE COURSE CATALOG WITH SYLLABUS MODALS
+       ========================================================================== -->
+  <section id="courses" class="py-16 sm:py-24 bg-slate-50 dark:bg-brandNavy-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-12 reveal-on-scroll">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brandNavy-100 dark:bg-brandNavy-800 text-brandNavy-700 dark:text-brandOrange-400 text-xs font-extrabold uppercase tracking-wider mb-3">
+          <i class="fa-solid fa-compass"></i> Industry-Aligned Curriculum
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brandNavy-700 dark:text-white tracking-tight">
+          Explore Our Job-Ready Computer Courses
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 mt-3 text-base sm:text-lg">
+          Whether you are a school/college student, commerce graduate, or working professional in Goregaon, choose from structured certificate and diploma tracks with live projects.
+        </p>
+      </div>
+
+      <!-- Interactive Search & Category Filter Bar -->
+      <div class="mb-10 space-y-5 reveal-on-scroll">
+        <!-- Category Pills -->
+        <div id="courseCategoryTabs" class="flex flex-wrap items-center justify-center gap-2.5" role="tablist" aria-label="Course Categories">
+          <button type="button" data-category="all" class="course-tab active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-brandNavy-700 text-white shadow-md transition">
+            All Programs (9)
+          </button>
+          <button type="button" data-category="accounting" class="course-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-brandNavy-900 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-800 hover:border-brandOrange-500 transition">
+            Accounting & Office
+          </button>
+          <button type="button" data-category="development" class="course-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-brandNavy-900 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-800 hover:border-brandOrange-500 transition">
+            Coding & Web Dev
+          </button>
+          <button type="button" data-category="data" class="course-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-brandNavy-900 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-800 hover:border-brandOrange-500 transition">
+            Data Science & AI
+          </button>
+          <button type="button" data-category="creative" class="course-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-brandNavy-900 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-800 hover:border-brandOrange-500 transition">
+            Design & Video Editing
+          </button>
+          <button type="button" data-category="foundation" class="course-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-brandNavy-900 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-800 hover:border-brandOrange-500 transition">
+            MS-CIT & Foundation
+          </button>
+        </div>
+
+        <!-- Quick Course Search Input -->
+        <div class="max-w-md mx-auto relative">
+          <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"></i>
+          <input id="courseSearchInput" type="search" placeholder="Search Tally, Python, React, Photoshop, Excel..."
+                 class="w-full pl-11 pr-4 py-3 rounded-2xl bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-800 text-sm text-slate-800 dark:text-white shadow-sm focus:outline-none focus:border-brandOrange-500 transition" />
+        </div>
+      </div>
+
+      <!-- Dynamic Course Cards Grid (Populated via JavaScript for rich interactivity & modal sync) -->
+      <div id="coursesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Rendered cleanly by JS -->
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="noCoursesMessage" class="hidden text-center py-12 bg-white dark:bg-brandNavy-900 rounded-3xl border border-slate-200 dark:border-slate-800">
+        <i class="fa-solid fa-folder-open text-4xl text-brandOrange-500 mb-3"></i>
+        <h3 class="text-lg font-bold text-brandNavy-700 dark:text-white">No matching courses found</h3>
+        <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Try clearing your search filter or click "All Programs".</p>
+        <button type="button" onclick="resetCourseFilters()" class="mt-4 px-5 py-2.5 rounded-xl bg-brandNavy-700 text-white text-sm font-semibold">
+          Show All Courses
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6. WHY CHOOSE RISERS COMPUTER INSTITUTE (GOREGAON ADVANTAGE)
+       ========================================================================== -->
+  <section id="why-risers" class="py-16 sm:py-24 bg-white dark:bg-brandNavy-900 border-y border-slate-200/70 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-14 gap-6 reveal-on-scroll">
+        <div class="max-w-2xl">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brandOrange-50 dark:bg-brandOrange-500/15 text-brandOrange-600 dark:text-brandOrange-400 text-xs font-extrabold uppercase tracking-wider mb-3">
+            <i class="fa-solid fa-star"></i> The Risers Learning Methodology
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-brandNavy-700 dark:text-white tracking-tight">
+            Why Students Across Goregaon & Jogeshwari Choose Risers
+          </h2>
+        </div>
+        <p class="text-slate-600 dark:text-slate-300 max-w-md text-sm sm:text-base">
+          We eliminate boring theory-only lectures. Every concept taught in class is immediately practiced on high-speed workstations under mentor supervision.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Advantage 1 -->
+        <div class="p-7 rounded-3xl bg-slate-50 dark:bg-brandNavy-950 border border-slate-200/80 dark:border-slate-800 hover:border-brandOrange-500/60 transition group reveal-on-scroll">
+          <div class="w-14 h-14 rounded-2xl bg-brandNavy-700 text-brandOrange-400 flex items-center justify-center text-2xl mb-5 group-hover:bg-brandOrange-500 group-hover:text-white transition">
+            <i class="fa-solid fa-location-crosshairs"></i>
+          </div>
+          <h3 class="text-xl font-bold text-brandNavy-700 dark:text-white mb-2.5">Prime Ram Mandir Connectivity</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Located just 2 minutes from Ram Mandir Railway Station (Goregaon West) & SV Road, making daily commute effortless for students from Goregaon, Jogeshwari, Malad & Andheri.
+          </p>
+        </div>
+
+        <!-- Advantage 2 -->
+        <div class="p-7 rounded-3xl bg-slate-50 dark:bg-brandNavy-950 border border-slate-200/80 dark:border-slate-800 hover:border-brandOrange-500/60 transition group reveal-on-scroll">
+          <div class="w-14 h-14 rounded-2xl bg-brandOrange-500 text-white flex items-center justify-center text-2xl mb-5 group-hover:bg-brandNavy-700 transition">
+            <i class="fa-solid fa-laptop-file"></i>
+          </div>
+          <h3 class="text-xl font-bold text-brandNavy-700 dark:text-white mb-2.5">1:1 Dedicated Workstation Policy</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            No sharing computers! Every enrolled student receives an individual Intel Core i5/i7 workstation with licensed software, dual-band fiber Wi-Fi, and extra practice hours.
+          </p>
+        </div>
+
+        <!-- Advantage 3 -->
+        <div class="p-7 rounded-3xl bg-slate-50 dark:bg-brandNavy-950 border border-slate-200/80 dark:border-slate-800 hover:border-brandOrange-500/60 transition group reveal-on-scroll">
+          <div class="w-14 h-14 rounded-2xl bg-brandNavy-700 text-brandOrange-400 flex items-center justify-center text-2xl mb-5 group-hover:bg-brandOrange-500 group-hover:text-white transition">
+            <i class="fa-solid fa-diagram-project"></i>
+          </div>
+          <h3 class="text-xl font-bold text-brandNavy-700 dark:text-white mb-2.5">Real-World Capstone Projects</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Build actual GST balance sheets, live responsive websites, Python dashboards, or brand design portfolios that you can showcase directly to Mumbai recruiters during interviews.
+          </p>
+        </div>
+
+        <!-- Advantage 4 -->
+        <div class="p-7 rounded-3xl bg-slate-50 dark:bg-brandNavy-950 border border-slate-200/80 dark:border-slate-800 hover:border-brandOrange-500/60 transition group reveal-on-scroll">
+          <div class="w-14 h-14 rounded-2xl bg-brandOrange-500 text-white flex items-center justify-center text-2xl mb-5 group-hover:bg-brandNavy-700 transition">
+            <i class="fa-solid fa-chalkboard-user"></i>
+          </div>
+          <h3 class="text-xl font-bold text-brandNavy-700 dark:text-white mb-2.5">Industry-Experienced Mentors</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Learn from working Chartered Accountants, Full-Stack Developers, and Senior Designers who teach practical corporate shortcuts rather than outdated textbook theory.
+          </p>
+        </div>
+
+        <!-- Advantage 5 -->
+        <div class="p-7 rounded-3xl bg-slate-50 dark:bg-brandNavy-950 border border-slate-200/80 dark:border-slate-800 hover:border-brandOrange-500/60 transition group reveal-on-scroll">
+          <div class="w-14 h-14 rounded-2xl bg-brandNavy-700 text-brandOrange-400 flex items-center justify-center text-2xl mb-5 group-hover:bg-brandOrange-500 group-hover:text-white transition">
+            <i class="fa-solid fa-user-tie"></i>
+          </div>
+          <h3 class="text-xl font-bold text-brandNavy-700 dark:text-white mb-2.5">Placement & Interview Readiness</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Dedicated career cell offering ATS-friendly resume building, LinkedIn optimization, mock technical interviews, and direct referrals to partner firms across Mumbai.
+          </p>
+        </div>
+
+        <!-- Advantage 6 -->
+        <div class="p-7 rounded-3xl bg-slate-50 dark:bg-brandNavy-950 border border-slate-200/80 dark:border-slate-800 hover:border-brandOrange-500/60 transition group reveal-on-scroll">
+          <div class="w-14 h-14 rounded-2xl bg-brandOrange-500 text-white flex items-center justify-center text-2xl mb-5 group-hover:bg-brandNavy-700 transition">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+          </div>
+          <h3 class="text-xl font-bold text-brandNavy-700 dark:text-white mb-2.5">Flexible Batches & Zero-Interest EMI</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Morning, afternoon, evening, and Sunday batches tailored for college timetables and office shifts, paired with pocket-friendly monthly fee installments.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       7. INTERACTIVE CERTIFICATE VERIFICATION & BATCH SCHEDULE PORTAL
+       ========================================================================== -->
+  <section id="verify-portal" class="py-16 sm:py-24 tech-grid-bg bg-slate-50 dark:bg-brandNavy-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        
+        <!-- Left: Live Student Certificate Verification Lookup -->
+        <div class="lg:col-span-6 rounded-3xl bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-800 shadow-premium p-6 sm:p-9 flex flex-col justify-between reveal-on-scroll">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brandNavy-50 dark:bg-brandNavy-800 text-brandNavy-700 dark:text-brandOrange-400 text-xs font-extrabold uppercase tracking-wider mb-3">
+              <i class="fa-solid fa-qrcode"></i> Employer & Student Verification
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-brandNavy-700 dark:text-white">
+              Verify Risers Digital Certificate
+            </h2>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2">
+              Every certificate issued by Risers Computer Institute carries a unique credential ID for instant employer authentication. Try sample IDs:
+              <button type="button" onclick="fillSampleCert('RCI-2026-101')" class="font-bold text-brandOrange-600 dark:text-brandOrange-400 underline hover:text-brandOrange-500">RCI-2026-101</button> or
+              <button type="button" onclick="fillSampleCert('RCI-2026-204')" class="font-bold text-brandOrange-600 dark:text-brandOrange-400 underline hover:text-brandOrange-500">RCI-2026-204</button>.
+            </p>
+
+            <form id="certVerifyForm" class="mt-6 flex flex-col sm:flex-row gap-3">
+              <input id="certIdInput" type="text" placeholder="Enter Certificate ID (e.g., RCI-2026-101)"
+                     class="flex-1 px-4 py-3.5 rounded-xl bg-slate-50 dark:bg-brandNavy-800 border border-slate-200 dark:border-slate-700 text-sm font-semibold uppercase tracking-wider text-slate-800 dark:text-white focus:outline-none focus:border-brandOrange-500" />
+              <button type="submit"
+                      class="px-6 py-3.5 rounded-xl bg-brandNavy-700 hover:bg-brandOrange-500 text-white font-bold text-sm transition shadow-md shrink-0">
+                <i class="fa-solid fa-shield-check mr-1.5"></i> Verify Now
+              </button>
+            </form>
+
+            <!-- Verification Result Box -->
+            <div id="certResultBox" class="mt-6 p-5 rounded-2xl bg-slate-50 dark:bg-brandNavy-800/80 border border-slate-200 dark:border-slate-700">
+              <div class="flex items-center gap-3 text-slate-500 dark:text-slate-400 text-sm">
+                <i class="fa-solid fa-circle-info text-brandOrange-500 text-lg"></i>
+                <span>Enter a student credential ID above to inspect verified course completion grade & issue date.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+            <span><i class="fa-solid fa-award text-brandOrange-500 mr-1"></i> ISO 9001:2015 Quality Standards</span>
+            <span>Valid for Private & Corporate Hiring</span>
+          </div>
+        </div>
+
+        <!-- Right: Live Batch Timings & Upcoming Demo Schedule -->
+        <div class="lg:col-span-6 rounded-3xl bg-brandNavy-700 text-white shadow-premium p-6 sm:p-9 flex flex-col justify-between reveal-on-scroll">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-brandOrange-300 text-xs font-extrabold uppercase tracking-wider mb-3">
+              <i class="fa-regular fa-calendar-days"></i> Ram Mandir Center Timings
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white">
+              Flexible Batch Slots & Upcoming Demos
+            </h2>
+            <p class="text-sm text-slate-200 mt-2">
+              Pick a batch schedule that fits your college lectures or office hours. Missed a session? Get complimentary backup lectures.
+            </p>
+
+            <div class="mt-6 space-y-3.5">
+              <div class="p-4 rounded-2xl bg-white/10 border border-white/10 flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <span class="text-xs font-bold uppercase text-brandOrange-300">Morning Early Bird</span>
+                  <h4 class="font-bold text-base">7:30 AM – 9:30 AM (Mon to Sat)</h4>
+                  <p class="text-xs text-slate-300">Ideal for College Students & Job Seekers</p>
+                </div>
+                <button type="button" onclick="openDemoModal('Morning Batch (7:30 AM)')" class="px-4 py-2 rounded-xl bg-brandOrange-500 hover:bg-brandOrange-600 text-white text-xs font-bold transition">
+                  Reserve Seat
+                </button>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white/10 border border-white/10 flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <span class="text-xs font-bold uppercase text-brandOrange-300">Regular Day Batches</span>
+                  <h4 class="font-bold text-base">10:00 AM – 5:00 PM (Hourly Slots)</h4>
+                  <p class="text-xs text-slate-300">Tally Prime, MS-CIT, Excel, Design & Coding</p>
+                </div>
+                <button type="button" onclick="openDemoModal('Daytime Batch (10 AM - 5 PM)')" class="px-4 py-2 rounded-xl bg-brandOrange-500 hover:bg-brandOrange-600 text-white text-xs font-bold transition">
+                  Reserve Seat
+                </button>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white/10 border border-white/10 flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <span class="text-xs font-bold uppercase text-brandOrange-300">Evening & Sunday Fast-Track</span>
+                  <h4 class="font-bold text-base">6:30 PM – 9:30 PM & Sunday 10 AM</h4>
+                  <p class="text-xs text-slate-300">Tailored for Working Professionals</p>
+                </div>
+                <button type="button" onclick="openDemoModal('Evening / Weekend Batch')" class="px-4 py-2 rounded-xl bg-brandOrange-500 hover:bg-brandOrange-600 text-white text-xs font-bold transition">
+                  Reserve Seat
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-white/15 flex items-center justify-between text-xs text-slate-200">
+            <span><i class="fa-solid fa-snowflake text-sky-300 mr-1"></i> Fully Air-Conditioned Computer Labs</span>
+            <span class="font-bold text-brandOrange-300">Free Demo Every Day!</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       8. MODERN LAB SHOWCASE & STUDENT SUCCESS STORIES
+       ========================================================================== -->
+  <section id="campus-reviews" class="py-16 sm:py-24 bg-white dark:bg-brandNavy-900 border-t border-slate-200/70 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Campus & Lab Infrastructure Cards -->
+      <div class="text-center max-w-3xl mx-auto mb-12 reveal-on-scroll">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brandNavy-100 dark:bg-brandNavy-800 text-brandNavy-700 dark:text-brandOrange-400 text-xs font-extrabold uppercase tracking-wider mb-3">
+          <i class="fa-solid fa-building-columns"></i> Campus & Infrastructure
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brandNavy-700 dark:text-white tracking-tight">
+          Designed for Focused Practical Excellence
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 mt-3 text-base">
+          Step inside our Ram Mandir, Goregaon West center equipped with high-performance workstations, smart interactive boards, and collaborative project zones.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7 mb-20">
+        <!-- Facility Card 1 -->
+        <div class="rounded-3xl overflow-hidden bg-slate-50 dark:bg-brandNavy-950 border border-slate-200 dark:border-slate-800 shadow-sm group reveal-on-scroll">
+          <div class="relative h-52 bg-gradient-to-br from-brandNavy-800 via-brandNavy-700 to-brandNavy-600 p-6 flex flex-col justify-between overflow-hidden">
+            <div class="flex justify-between items-start z-10">
+              <span class="px-3 py-1 rounded-full bg-brandOrange-500 text-white text-xs font-bold">Lab Zone 01</span>
+              <i class="fa-solid fa-computer text-4xl text-white/25 group-hover:scale-110 transition"></i>
+            </div>
+            <!-- Stylized SVG Illustration of Modern Lab -->
+            <svg class="absolute right-3 bottom-2 w-40 h-28 opacity-20" viewBox="0 0 160 110" fill="none">
+              <rect x="10" y="15" width="60" height="40" rx="4" stroke="white" stroke-width="3"/>
+              <line x1="25" y1="65" x2="55" y2="65" stroke="white" stroke-width="3"/>
+              <rect x="85" y="25" width="60" height="40" rx="4" stroke="#F77F00" stroke-width="3"/>
+              <line x1="100" y1="75" x2="130" y2="75" stroke="#F77F00" stroke-width="3"/>
+            </svg>
+            <div class="z-10">
+              <h3 class="text-xl font-extrabold text-white">High-Speed Practical Lab</h3>
+              <p class="text-xs text-slate-200 mt-1">Core i5/i7 Systems • SSD Storage • Dual-Band Fiber</p>
+            </div>
+          </div>
+          <div class="p-6">
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Pre-configured with Tally Prime, Adobe Creative Cloud, VS Code, Python Anaconda, Power BI, and MS Office 365 for lag-free hands-on execution.
+            </p>
+          </div>
+        </div>
+
+        <!-- Facility Card 2 -->
+        <div class="rounded-3xl overflow-hidden bg-slate-50 dark:bg-brandNavy-950 border border-slate-200 dark:border-slate-800 shadow-sm group reveal-on-scroll">
+          <div class="relative h-52 bg-gradient-to-br from-brandOrange-600 via-brandOrange-500 to-amber-500 p-6 flex flex-col justify-between overflow-hidden">
+            <div class="flex justify-between items-start z-10">
+              <span class="px-3 py-1 rounded-full bg-brandNavy-700 text-white text-xs font-bold">Classroom 02</span>
+              <i class="fa-solid fa-chalkboard text-4xl text-white/30 group-hover:scale-110 transition"></i>
+            </div>
+            <div class="z-10">
+              <h3 class="text-xl font-extrabold text-white">Interactive Smart Studio</h3>
+              <p class="text-xs text-white/90 mt-1">HD Projection • Live Code & Accounting Walkthroughs</p>
+            </div>
+          </div>
+          <div class="p-6">
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Air-conditioned, ergonomic classrooms capped at 12 students per batch so trainers can inspect every student's screen and resolve doubts immediately.
+            </p>
+          </div>
+        </div>
+
+        <!-- Facility Card 3 -->
+        <div class="rounded-3xl overflow-hidden bg-slate-50 dark:bg-brandNavy-950 border border-slate-200 dark:border-slate-800 shadow-sm group reveal-on-scroll">
+          <div class="relative h-52 bg-gradient-to-br from-brandNavy-900 via-brandNavy-700 to-sky-900 p-6 flex flex-col justify-between overflow-hidden">
+            <div class="flex justify-between items-start z-10">
+              <span class="px-3 py-1 rounded-full bg-brandOrange-500 text-white text-xs font-bold">Career Desk</span>
+              <i class="fa-solid fa-handshake text-4xl text-white/25 group-hover:scale-110 transition"></i>
+            </div>
+            <div class="z-10">
+              <h3 class="text-xl font-extrabold text-white">Portfolio & Placement Cell</h3>
+              <p class="text-xs text-slate-200 mt-1">Mock Interviews • Resume Studio • Local Hiring Drives</p>
+            </div>
+          </div>
+          <div class="p-6">
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Dedicated counseling desk guiding students on GitHub portfolios, Behance design reels, GST filing case studies, and interviews with Goregaon & Andheri companies.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Student Testimonials -->
+      <div class="border-t border-slate-200 dark:border-slate-800 pt-16">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4 reveal-on-scroll">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-brandOrange-500">Student Voices</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-brandNavy-700 dark:text-white mt-1">
+              Trusted by Learners Across Mumbai Suburbs
+            </h3>
+          </div>
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/30">
+            <div class="flex text-amber-500 text-sm">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <span class="text-xs font-bold text-brandNavy-700 dark:text-amber-300">4.9/5 Student Satisfaction</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+          <!-- Review 1 -->
+          <div class="p-7 rounded-3xl bg-slate-50 dark:bg-brandNavy-950 border border-slate-200 dark:border-slate-800 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <div class="flex text-brandOrange-500 text-sm mb-4">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-sm text-slate-700 dark:text-slate-300 italic leading-relaxed">
+                "Being right next to Ram Mandir station made attending evening batches after my B.Com lectures super convenient. The Tally Prime + GST and Advanced Excel training helped me land an Accounts Executive role in Goregaon East within 3 weeks of completing my course!"
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200/70 dark:border-slate-800 flex items-center gap-3">
+              <div class="w-11 h-11 rounded-full bg-brandNavy-700 text-white font-bold flex items-center justify-center text-sm">SP</div>
+              <div>
+                <h4 class="text-sm font-bold text-brandNavy-700 dark:text-white">Sneha Parab</h4>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Tally Prime & Advanced Excel • Goregaon West</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="p-7 rounded-3xl bg-slate-50 dark:bg-brandNavy-950 border border-slate-200 dark:border-slate-800 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <div class="flex text-brandOrange-500 text-sm mb-4">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-sm text-slate-700 dark:text-slate-300 italic leading-relaxed">
+                "I joined Risers Computer Institute with zero coding experience. The faculty broke down HTML, CSS, JavaScript, and React step by step with real websites. Having my own dedicated PC in every class made all the difference."
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200/70 dark:border-slate-800 flex items-center gap-3">
+              <div class="w-11 h-11 rounded-full bg-brandOrange-500 text-white font-bold flex items-center justify-center text-sm">AK</div>
+              <div>
+                <h4 class="text-sm font-bold text-brandNavy-700 dark:text-white">Aarav Kulkarni</h4>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Full Stack Web Development • Jogeshwari</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="p-7 rounded-3xl bg-slate-50 dark:bg-brandNavy-950 border border-slate-200 dark:border-slate-800 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <div class="flex text-brandOrange-500 text-sm mb-4">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-sm text-slate-700 dark:text-slate-300 italic leading-relaxed">
+                "The Graphic Design & Video Editing diploma at Risers is top-notch. From Photoshop posters to Premiere Pro reels, we built an entire freelance portfolio. Today I handle social media creatives for three Mumbai brands."
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200/70 dark:border-slate-800 flex items-center gap-3">
+              <div class="w-11 h-11 rounded-full bg-brandNavy-700 text-white font-bold flex items-center justify-center text-sm">ZM</div>
+              <div>
+                <h4 class="text-sm font-bold text-brandNavy-700 dark:text-white">Zoya Merchant</h4>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Graphic Design & Video Editing • Oshiwara</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       9. FREQUENTLY ASKED QUESTIONS (ACCORDION)
+       ========================================================================== -->
+  <section id="faq" class="py-16 sm:py-24 bg-slate-50 dark:bg-brandNavy-950">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 reveal-on-scroll">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brandOrange-50 dark:bg-brandOrange-500/15 text-brandOrange-600 dark:text-brandOrange-400 text-xs font-extrabold uppercase tracking-wider mb-3">
+          <i class="fa-solid fa-circle-question"></i> Got Questions?
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brandNavy-700 dark:text-white">
+          Frequently Asked Questions
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 mt-2 text-sm sm:text-base">
+          Everything you need to know before joining Risers Computer Institute in Ram Mandir, Goregaon West.
+        </p>
+      </div>
+
+      <div class="space-y-4 reveal-on-scroll" id="faqAccordion">
+        <!-- FAQ 1 -->
+        <div class="faq-item active rounded-2xl bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-brandNavy-700 dark:text-white text-base">
+            <span>Where exactly is Risers Computer Institute located in Goregaon?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron text-brandOrange-500 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content px-6">
+            <p class="pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              We are conveniently located right near <strong>Ram Mandir Railway Station (West), Goregaon West, Mumbai – 400104</strong>, just a 2-minute walk from the station exit and easily accessible from SV Road, Link Road, Jogeshwari, and Goregaon East/West.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item rounded-2xl bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-brandNavy-700 dark:text-white text-base">
+            <span>Can I attend a free demo lecture before paying admission fees?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron text-brandOrange-500 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content px-6">
+            <p class="pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Yes! We encourage every student and parent to visit our Ram Mandir lab, meet our instructors, and attend a <strong>100% Free Practical Demo Session</strong> before enrolling. You can book your slot directly using any "Book Free Demo" button on this page.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item rounded-2xl bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-brandNavy-700 dark:text-white text-base">
+            <span>Are fees payable in monthly installments (EMI)?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron text-brandOrange-500 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content px-6">
+            <p class="pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Absolutely. To ensure quality tech education stays affordable for every student, we offer <strong>0% interest monthly installment plans</strong> as well as special combo discounts if you enroll in two career modules together (e.g., Tally Prime + Advanced Excel).
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item rounded-2xl bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-brandNavy-700 dark:text-white text-base">
+            <span>Do I need my own laptop to join courses at Risers?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron text-brandOrange-500 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content px-6">
+            <p class="pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              No personal laptop is required! Every student is allotted an individual high-speed desktop PC during class as well as extra daily practice hours in our air-conditioned computer lab. If you own a laptop, our trainers will also help you install the required software on it for free.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item rounded-2xl bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-brandNavy-700 dark:text-white text-base">
+            <span>Will I receive a recognized certificate and placement assistance?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron text-brandOrange-500 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content px-6">
+            <p class="pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Yes. Upon completing your coursework and practical evaluation, you receive an ISO-certified, QR-verifiable Certificate/Diploma from Risers Computer Institute along with resume preparation, mock interviews, and job referrals across Mumbai.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       10. LOCATION, GOOGLE MAP & ADMISSION ENQUIRY SECTION
+       ========================================================================== -->
+  <section id="contact" class="py-16 sm:py-24 bg-white dark:bg-brandNavy-900 border-t border-slate-200/80 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14 reveal-on-scroll">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brandNavy-100 dark:bg-brandNavy-800 text-brandNavy-700 dark:text-brandOrange-400 text-xs font-extrabold uppercase tracking-wider mb-3">
+          <i class="fa-solid fa-map-location-dot"></i> Visit Our Goregaon Campus
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brandNavy-700 dark:text-white">
+          Start Your Career Journey Today
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 mt-3 text-base">
+          Drop by our Ram Mandir center for a free career roadmap session or send us an instant admission inquiry below.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        
+        <!-- Left: Campus Details & Embedded Map -->
+        <div class="lg:col-span-6 flex flex-col justify-between space-y-6 reveal-on-scroll">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-brandNavy-950 border border-slate-200 dark:border-slate-800">
+              <div class="w-10 h-10 rounded-xl bg-brandNavy-700 text-brandOrange-400 flex items-center justify-center mb-3">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <h3 class="font-bold text-brandNavy-700 dark:text-white text-base">Institute Address</h3>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
+                Risers Computer Institute, Near Ram Mandir Railway Station (W), Goregaon West, Mumbai – 400104, Maharashtra
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-brandNavy-950 border border-slate-200 dark:border-slate-800">
+              <div class="w-10 h-10 rounded-xl bg-brandOrange-500 text-white flex items-center justify-center mb-3">
+                <i class="fa-solid fa-headset"></i>
+              </div>
+              <h3 class="font-bold text-brandNavy-700 dark:text-white text-base">Admissions Helpline</h3>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
+                Call / WhatsApp: <a href="tel:+919820451290" class="font-bold text-brandNavy-700 dark:text-brandOrange-400">+91 98204 51290</a><br />
+                Email: <span class="font-medium">admissions@risersinstitute.in</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Google Map Embed centered on Ram Mandir Station, Goregaon West -->
+          <div class="rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-md flex-1 min-h-[290px]">
+            <iframe
+              title="Risers Computer Institute Location near Ram Mandir Station Goregaon West"
+              src="https://www.google.com/maps?q=Ram+Mandir+Railway+Station,+Goregaon+West,+Mumbai&output=embed"
+              class="w-full h-full min-h-[290px] border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Right: Full Admission & Callback Form -->
+        <div class="lg:col-span-6 rounded-3xl bg-slate-50 dark:bg-brandNavy-950 border border-slate-200 dark:border-slate-800 p-6 sm:p-9 shadow-premium reveal-on-scroll">
+          <h3 class="text-2xl font-extrabold text-brandNavy-700 dark:text-white">
+            Admission & Free Demo Enquiry Form
+          </h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 mt-1 mb-6">
+            Fill in your details and our academic counselor will contact you within 15 minutes with syllabus PDF & fee structure.
+          </p>
+
+          <form id="mainContactForm" class="space-y-4" novalidate>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="contactName" class="block text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1.5">Full Name *</label>
+                <input id="contactName" type="text" required placeholder="Enter your full name"
+                       class="w-full px-4 py-3 rounded-xl bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-white focus:outline-none focus:border-brandOrange-500" />
+              </div>
+              <div>
+                <label for="contactPhone" class="block text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1.5">Phone / WhatsApp *</label>
+                <input id="contactPhone" type="tel" required placeholder="10-digit mobile number"
+                       class="w-full px-4 py-3 rounded-xl bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-white focus:outline-none focus:border-brandOrange-500" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="contactCourse" class="block text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1.5">Interested Course *</label>
+                <select id="contactCourse"
+                        class="w-full px-4 py-3 rounded-xl bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-white focus:outline-none focus:border-brandOrange-500">
+                  <option value="Tally Prime + GST & Taxation">Tally Prime + GST & Taxation</option>
+                  <option value="Advanced Excel & Corporate MIS">Advanced Excel & Corporate MIS</option>
+                  <option value="Full Stack Web Development">Full Stack Web Development</option>
+                  <option value="Python & Data Analytics">Python & Data Analytics</option>
+                  <option value="Graphic Design & Video Editing">Graphic Design & Video Editing</option>
+                  <option value="Digital Marketing & AI Tools">Digital Marketing & AI Tools</option>
+                  <option value="MS-CIT & Computer Fundamentals">MS-CIT & Computer Fundamentals</option>
+                  <option value="C, C++ & Java Programming">C, C++ & Java Programming</option>
+                  <option value="Career Counseling (Not Decided)">Not Decided — Need Career Guidance</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="contactBatch" class="block text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1.5">Preferred Batch Timing</label>
+                <select id="contactBatch"
+                        class="w-full px-4 py-3 rounded-xl bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-white focus:outline-none focus:border-brandOrange-500">
+                  <option value="Morning (7:30 AM - 11:00 AM)">Morning (7:30 AM – 11:00 AM)</option>
+                  <option value="Afternoon (12:00 PM - 4:00 PM)">Afternoon (12:00 PM – 4:00 PM)</option>
+                  <option value="Evening (5:30 PM - 9:30 PM)">Evening (5:30 PM – 9:30 PM)</option>
+                  <option value="Weekend / Sunday Special">Weekend / Sunday Special</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="contactMessage" class="block text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1.5">Current Qualification / Query (Optional)</label>
+              <textarea id="contactMessage" rows="3" placeholder="e.g., SYBCom student looking for Tally + Excel combo batch..."
+                        class="w-full px-4 py-3 rounded-xl bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-white focus:outline-none focus:border-brandOrange-500"></textarea>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+              <button type="submit"
+                      class="w-full py-3.5 px-5 rounded-xl bg-brandNavy-700 hover:bg-brandNavy-800 text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2">
+                <i class="fa-solid fa-paper-plane text-brandOrange-400"></i>
+                <span>Submit Enquiry</span>
+              </button>
+              <button type="button" onclick="submitContactToWhatsApp()"
+                      class="w-full py-3.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>Send via WhatsApp</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       11. MULTI-COLUMN INSTITUTIONAL FOOTER
+       ========================================================================== -->
+  <footer class="bg-brandNavy-900 text-slate-300 pt-16 pb-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        
+        <!-- Col 1: Brand Identity -->
+        <div class="space-y-4">
+          <div class="inline-block bg-white px-4 py-2.5 rounded-2xl shadow-md" oncontextmenu="return false;">
+            <svg class="h-11 w-auto brand-asset-protected" viewBox="0 0 360 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="26" y="34" width="11" height="11" rx="1.5" fill="#F77F00"/>
+              <rect x="41" y="25" width="12" height="12" rx="1.5" fill="#0E3B75"/>
+              <rect x="17" y="49" width="10" height="10" rx="1.5" fill="#FF9433"/>
+              <rect x="33" y="49" width="12" height="12" rx="1.5" fill="#062B5B"/>
+              <rect x="28" y="65" width="10" height="10" rx="1.5" fill="#062B5B"/>
+              <path d="M12 84H80C83 84 85 86 85 89H8C8 86 10 84 12 84Z" fill="#062B5B"/>
+              <path d="M36 84L52 54L60 56L44 84H36Z" fill="#062B5B"/>
+              <path d="M46 20H88C105 20 116 29 116 43C116 54 109 62 98 65L118 89H98L81 67H66L55 56H86C94 56 99 51 99 44C99 37 94 33 86 33H54C48 33 46 27 46 20Z" fill="#062B5B"/>
+              <path d="M52 56C78 49 102 36 121 17L113 11L142 4L136 33L128 26C108 46 82 58 51 62L52 56Z" fill="#F77F00"/>
+              <rect x="132" y="34" width="16" height="55" rx="3" fill="#062B5B"/>
+              <path d="M198 46H173C170 46 168 47.5 168 49.5C168 51.5 170 53 174 53H189C201 53 208 59 208 70C208 82 199 89 185 89H156V77H184C189 77 192 75 192 72C192 69 189 67 184 67H170C158 67 152 60 152 50C152 39 160 34 173 34H198V46Z" fill="#062B5B"/>
+              <path d="M216 34H260V46H232V77H260V89H216V34Z" fill="#062B5B"/>
+              <rect x="234" y="56" width="23" height="11" rx="2" fill="#F77F00"/>
+              <path d="M268 34H297C310 34 318 41 318 52C318 60 313 66 305 68L319 89H301L289 70H284V89H268V34ZM284 46V58H295C300 58 303 56 303 52C303 48 300 46 295 46H284Z" fill="#062B5B"/>
+              <path d="M356 46H337C334 46 332 47.5 332 49.5C332 51.5 334 53 338 53H347C356 53 360 59 360 70C360 82 352 89 340 89H322V77H339C343 77 345 75 345 72C345 69 343 67 339 67H331C323 67 319 60 319 50C319 39 326 34 337 34H356V46Z" fill="#062B5B"/>
+              <line x1="12" y1="102" x2="46" y2="102" stroke="#062B5B" stroke-width="2.2" stroke-linecap="round"/>
+              <text x="184" y="106" text-anchor="middle" fill="#062B5B" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="700" font-size="13" letter-spacing="4.8">COMPUTER INSTITUTE</text>
+              <line x1="322" y1="102" x2="356" y2="102" stroke="#062B5B" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Empowering students and professionals in Ram Mandir, Goregaon West with practical IT, accounting, coding, and digital design skills that accelerate real career growth.
+          </p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="#contact" aria-label="Instagram" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-brandOrange-500 text-white flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#contact" aria-label="Facebook" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-brandOrange-500 text-white flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#contact" aria-label="LinkedIn" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-brandOrange-500 text-white flex items-center justify-center transition"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#contact" aria-label="YouTube" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-brandOrange-500 text-white flex items-center justify-center transition"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Navigation -->
+        <div>
+          <h4 class="text-white font-bold text-base mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="hover:text-brandOrange-400 transition">Home</a></li>
+            <li><a href="#courses" class="hover:text-brandOrange-400 transition">All Computer Courses</a></li>
+            <li><a href="#why-risers" class="hover:text-brandOrange-400 transition">Why Choose Risers</a></li>
+            <li><a href="#verify-portal" class="hover:text-brandOrange-400 transition">Certificate Verification</a></li>
+            <li><a href="#campus-reviews" class="hover:text-brandOrange-400 transition">Computer Lab & Reviews</a></li>
+            <li><a href="#faq" class="hover:text-brandOrange-400 transition">Student FAQs</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Popular Courses -->
+        <div>
+          <h4 class="text-white font-bold text-base mb-4">Flagship Programs</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#courses" class="hover:text-brandOrange-400 transition">Tally Prime with GST & Taxation</a></li>
+            <li><a href="#courses" class="hover:text-brandOrange-400 transition">Advanced Excel & Corporate MIS</a></li>
+            <li><a href="#courses" class="hover:text-brandOrange-400 transition">Full Stack Web Development</a></li>
+            <li><a href="#courses" class="hover:text-brandOrange-400 transition">Python & Data Analytics</a></li>
+            <li><a href="#courses" class="hover:text-brandOrange-400 transition">Graphic Design & Video Editing</a></li>
+            <li><a href="#courses" class="hover:text-brandOrange-400 transition">MS-CIT & Office Automation</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Ram Mandir Campus Info -->
+        <div>
+          <h4 class="text-white font-bold text-base mb-4">Ram Mandir Campus</h4>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-2.5">
+              <i class="fa-solid fa-location-dot text-brandOrange-400 mt-1"></i>
+              <span>Near Ram Mandir Railway Station (W), Goregaon West, Mumbai – 400104</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-phone text-brandOrange-400"></i>
+              <a href="tel:+919820451290" class="hover:text-white">+91 98204 51290</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-clock text-brandOrange-400"></i>
+              <span>Mon – Sat: 7:00 AM – 9:30 PM</span>
+            </li>
+          </ul>
+          <button type="button" onclick="openDemoModal('Free Campus Visit')" class="mt-5 w-full py-2.5 px-4 rounded-xl bg-brandOrange-500 hover:bg-brandOrange-600 text-white font-bold text-xs transition">
+            Book Free Demo Session
+          </button>
+        </div>
+      </div>
+
+      <!-- Bottom Legal Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>© 2026 RISERS COMPUTER INSTITUTE, Goregaon West, Mumbai. All Rights Reserved.</p>
+        <div class="flex items-center gap-5">
+          <button type="button" onclick="openLegalModal('privacy')" class="hover:text-brandOrange-400 transition">Privacy Policy</button>
+          <button type="button" onclick="openLegalModal('terms')" class="hover:text-brandOrange-400 transition">Terms & Conditions</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       12. FLOATING WHATSAPP & DIRECT CALL ACTION BUTTONS
+       ========================================================================== -->
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
+    <!-- Direct Call Button -->
+    <a href="tel:+919820451290" aria-label="Call Risers Computer Institute"
+       class="w-13 h-13 p-3.5 rounded-full bg-brandNavy-700 hover:bg-brandNavy-800 text-white shadow-xl border border-white/15 flex items-center justify-center transition transform hover:scale-105">
+      <i class="fa-solid fa-phone text-lg text-brandOrange-400"></i>
+    </a>
+
+    <!-- Floating WhatsApp Button -->
+    <button type="button" onclick="openQuickWhatsAppChat()" aria-label="Chat on WhatsApp"
+            class="relative pulse-ring w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-xl flex items-center justify-center transition transform hover:scale-105">
+      <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </button>
+  </div>
+
+  <!-- ==========================================================================
+       13. MODALS: COURSE SYLLABUS MODAL, BOOK DEMO MODAL, LEGAL MODAL & TOAST
+       ========================================================================== -->
+
+  <!-- Course Syllabus & Enrollment Modal -->
+  <div id="syllabusModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="syllabusModalTitle">
+    <div class="bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl p-6 sm:p-8 modal-panel">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-slate-200 dark:border-slate-800">
+        <div>
+          <span id="syllabusModalBadge" class="inline-block px-3 py-1 rounded-full bg-brandOrange-50 dark:bg-brandOrange-500/15 text-brandOrange-600 dark:text-brandOrange-400 text-xs font-extrabold uppercase mb-2">
+            Certification Track
+          </span>
+          <h3 id="syllabusModalTitle" class="text-2xl font-extrabold text-brandNavy-700 dark:text-white">Course Title</h3>
+        </div>
+        <button type="button" onclick="closeModal('syllabusModal')" aria-label="Close Syllabus Modal"
+                class="p-2 rounded-xl bg-slate-100 dark:bg-brandNavy-800 text-slate-600 dark:text-slate-300 hover:bg-brandOrange-500 hover:text-white transition">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <div id="syllabusModalBody" class="py-5 space-y-5 text-sm text-slate-600 dark:text-slate-300">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="pt-4 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row gap-3">
+        <button id="syllabusModalDemoBtn" type="button"
+                class="flex-1 py-3.5 px-5 rounded-xl bg-brandOrange-500 hover:bg-brandOrange-600 text-white font-bold text-sm shadow-orange-glow transition flex items-center justify-center gap-2">
+          <i class="fa-solid fa-calendar-check"></i>
+          <span>Book Free Demo for This Course</span>
+        </button>
+        <button id="syllabusModalWaBtn" type="button"
+                class="flex-1 py-3.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span>Get Fees on WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Book Free Demo / Welcome Scholarship Modal -->
+  <div id="demoModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="demoModalHeading">
+    <div class="bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-md w-full shadow-2xl overflow-hidden modal-panel">
+      <div class="bg-gradient-to-r from-brandNavy-700 to-brandNavy-600 p-6 text-white relative">
+        <button type="button" onclick="closeModal('demoModal')" aria-label="Close Demo Modal"
+                class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-white/15 hover:bg-brandOrange-500 text-white flex items-center justify-center transition">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <span class="inline-block px-3 py-1 rounded-full bg-brandOrange-500 text-white text-[11px] font-extrabold uppercase tracking-wider mb-2">
+          Risers Goregaon West Special
+        </span>
+        <h3 id="demoModalHeading" class="text-2xl font-extrabold">Book Your Free Demo Class</h3>
+        <p class="text-xs text-slate-200 mt-1">
+          Experience 1-on-1 practical lab training near Ram Mandir Station & claim up to 15% early-admission fee waiver!
+        </p>
+      </div>
+
+      <form id="popupDemoForm" class="p-6 space-y-4" novalidate>
+        <div>
+          <label for="popupName" class="block text-xs font-bold uppercase text-slate-600 dark:text-slate-300 mb-1">Student Name *</label>
+          <input id="popupName" type="text" required placeholder="Enter full name"
+                 class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-brandNavy-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-white focus:outline-none focus:border-brandOrange-500" />
+        </div>
+        <div>
+          <label for="popupPhone" class="block text-xs font-bold uppercase text-slate-600 dark:text-slate-300 mb-1">WhatsApp / Mobile Number *</label>
+          <input id="popupPhone" type="tel" required placeholder="e.g., 98204 51290"
+                 class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-brandNavy-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-white focus:outline-none focus:border-brandOrange-500" />
+        </div>
+        <div>
+          <label for="popupCourse" class="block text-xs font-bold uppercase text-slate-600 dark:text-slate-300 mb-1">Preferred Course / Slot</label>
+          <input id="popupCourse" type="text" value="Tally Prime / Web Dev / Excel"
+                 class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-brandNavy-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-white focus:outline-none focus:border-brandOrange-500" />
+        </div>
+        <button type="submit"
+                class="w-full py-3.5 px-5 rounded-xl bg-brandOrange-500 hover:bg-brandOrange-600 text-white font-bold text-sm shadow-orange-glow transition flex items-center justify-center gap-2">
+          <span>Confirm Free Demo Slot</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Legal Policy Modal (Privacy Policy / Terms) -->
+  <div id="legalModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm modal-backdrop" role="dialog" aria-modal="true">
+    <div class="bg-white dark:bg-brandNavy-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-xl w-full max-h-[85vh] overflow-y-auto shadow-2xl p-6 sm:p-8 modal-panel">
+      <div class="flex items-center justify-between pb-4 border-b border-slate-200 dark:border-slate-800">
+        <h3 id="legalModalTitle" class="text-xl font-extrabold text-brandNavy-700 dark:text-white">Privacy Policy</h3>
+        <button type="button" onclick="closeModal('legalModal')" class="p-2 rounded-xl bg-slate-100 dark:bg-brandNavy-800 text-slate-600 dark:text-slate-300">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="legalModalContent" class="py-4 text-sm text-slate-600 dark:text-slate-300 space-y-3 leading-relaxed"></div>
+    </div>
+  </div>
+
+  <!-- Custom Non-Blocking Toast Notification Banner -->
+  <div id="toastNotification" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden max-w-md w-[92%] px-5 py-4 rounded-2xl bg-brandNavy-800 text-white border border-brandOrange-500/50 shadow-2xl flex items-center gap-3.5 transition-all duration-300">
+    <div id="toastIcon" class="w-9 h-9 rounded-xl bg-brandOrange-500 text-white flex items-center justify-center shrink-0">
+      <i class="fa-solid fa-check"></i>
+    </div>
+    <div class="flex-1 text-xs sm:text-sm font-medium" id="toastMessage">
+      Thank you! Your request has been received.
+    </div>
+    <button type="button" onclick="hideToast()" class="text-slate-400 hover:text-white">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+  </div>
+
+  <!-- ==========================================================================
+       14. APPLICATION JAVASCRIPT (DATA, MODALS, VERIFICATION, THEME & FORMS)
+       ========================================================================== -->
+  <script>
+    /* --------------------------------------------------------------------------
+       A. COMPREHENSIVE COURSE CATALOG DATA
+       -------------------------------------------------------------------------- */
+    const COURSES_DATA = [
+      {
+        id: 'tally-gst',
+        title: 'Tally Prime with GST & Taxation',
+        category: 'accounting',
+        categoryLabel: 'Accounting & Finance',
+        duration: '2.5 Months',
+        level: '10th / 12th / B.Com / Graduates',
+        projects: '4 Live Company Books',
+        badge: 'Most Popular',
+        icon: 'fa-calculator',
+        tools: ['Tally Prime 4.0', 'GST E-Way Bill', 'TDS/TCS', 'Payroll & Banking'],
+        summary: 'Become a job-ready Accounts Executive with end-to-end computerized accounting, GST return filing (GSTR-1, 2B, 3B), inventory valuation, and payroll management.',
+        modules: [
+          'Company Creation, Ledger Setup, Cost Centers & Voucher Entries',
+          'Complete GST Configuration, E-Invoicing & GSTR-1 / GSTR-3B Computation',
+          'TDS, TCS, Bank Reconciliation Statement (BRS) & Cheque Printing',
+          'Inventory Management, Batch-wise Stock & Final Balance Sheet Reporting'
+        ],
+        careers: ['Accounts Executive', 'GST Billing Operator', 'Taxation Assistant', 'Junior Accountant']
+      },
+      {
+        id: 'adv-excel-mis',
+        title: 'Advanced Excel & Corporate MIS',
+        category: 'accounting',
+        categoryLabel: 'Corporate Analytics',
+        duration: '1.5 Months',
+        level: 'Students & Working Professionals',
+        projects: '6 Live MIS Dashboards',
+        badge: 'High Demand',
+        icon: 'fa-file-excel',
+        tools: ['XLOOKUP & Index-Match', 'Pivot Tables', 'Power Query', 'Macros & VBA'],
+        summary: 'Master corporate spreadsheet automation, dynamic KPI dashboards, data cleaning with Power Query, and essential financial functions demanded by Mumbai corporates.',
+        modules: [
+          '100+ Corporate Formulas: XLOOKUP, INDEX-MATCH, SUMIFS, IFERROR & Text Functions',
+          'Interactive Pivot Tables, Slicers, Timelines & Executive Management Dashboards',
+          'Data Validation, Conditional Formatting & Automated Power Query Pipelines',
+          'Introduction to Macros & Automated Daily MIS Report Generation'
+        ],
+        careers: ['MIS Executive', 'Data Operations Analyst', 'Back-Office Coordinator', 'Finance Analyst']
+      },
+      {
+        id: 'fullstack-web',
+        title: 'Full Stack Web Development',
+        category: 'development',
+        categoryLabel: 'Software Engineering',
+        duration: '6 Months',
+        level: 'Beginners & IT Aspirants',
+        projects: '5 Deployed Web Apps',
+        badge: 'Career Flagship',
+        icon: 'fa-code',
+        tools: ['HTML5 & CSS3', 'Tailwind & JS ES6+', 'React.js', 'Node.js & MongoDB'],
+        summary: 'Build modern, responsive full-stack web applications from scratch. Learn frontend UI engineering, REST APIs, database modeling, and GitHub deployment.',
+        modules: [
+          'Semantic HTML5, Modern CSS3, Flexbox/Grid & Responsive Tailwind UI Design',
+          'JavaScript ES6+, DOM Manipulation, Async/Await & Fetch API Integration',
+          'React.js Component Architecture, Hooks, State Management & Routing',
+          'Backend APIs with Node.js, Express, MongoDB & Live Cloud Deployment'
+        ],
+        careers: ['Frontend Developer', 'Full Stack Web Developer', 'React JS Developer', 'Freelance Web Engineer']
+      },
+      {
+        id: 'python-data',
+        title: 'Python Programming & Data Analytics',
+        category: 'data',
+        categoryLabel: 'Data Science & AI',
+        duration: '3.5 Months',
+        level: 'All Streams (No Coding Needed)',
+        projects: '5 Real Datasets',
+        badge: 'Trending 2026',
+        icon: 'fa-chart-line',
+        tools: ['Python 3', 'Pandas & NumPy', 'SQL Databases', 'Power BI'],
+        summary: 'Transform raw business data into actionable insights using Python, SQL queries, exploratory data analysis, and interactive Microsoft Power BI storytelling.',
+        modules: [
+          'Core Python Programming: Data Structures, Functions, File Handling & OOPs',
+          'Data Wrangling & Statistical Analysis with NumPy, Pandas & Matplotlib',
+          'Relational Databases & Complex Analytical Queries using SQL',
+          'Interactive Business Intelligence Dashboards with Power BI'
+        ],
+        careers: ['Junior Data Analyst', 'Python Developer', 'Business Intelligence Analyst', 'MIS Data Specialist']
+      },
+      {
+        id: 'graphic-video',
+        title: 'Graphic Design & Video Editing',
+        category: 'creative',
+        categoryLabel: 'Creative Media Studio',
+        duration: '4 Months',
+        level: 'Creative Learners & Freelancers',
+        projects: '15+ Portfolio Creatives',
+        badge: 'Studio Track',
+        icon: 'fa-pen-nib',
+        tools: ['Adobe Photoshop', 'Illustrator', 'CorelDRAW', 'Premiere Pro & Canva'],
+        summary: 'Design high-converting brand identities, social media campaigns, print packaging, and cinematic YouTube/Instagram reels for agencies and brands.',
+        modules: [
+          'Visual Design Principles, Typography, Color Psychology & Brand Identity',
+          'Adobe Photoshop Photo Retouching, Social Media Ads & Poster Compositing',
+          'Vector Logo Design, Packaging & Print Layouts in Illustrator & CorelDRAW',
+          'Video Editing, Color Grading, Transitions & Reels Mastery in Premiere Pro'
+        ],
+        careers: ['Graphic Designer', 'Social Media Creative Designer', 'Video Editor', 'Freelance Brand Designer']
+      },
+      {
+        id: 'digital-marketing-ai',
+        title: 'Digital Marketing & AI Productivity',
+        category: 'data',
+        categoryLabel: 'Growth & AI Tools',
+        duration: '3 Months',
+        level: 'Students, Entrepreneurs & Marketers',
+        projects: 'Live Ad Campaigns',
+        badge: 'AI Powered',
+        icon: 'fa-bullhorn',
+        tools: ['Google Ads & SEO', 'Meta Ads Manager', 'GA4 Analytics', 'ChatGPT & AI Tools'],
+        summary: 'Master search engine optimization, Google & Instagram paid ads, content strategy, and AI automation workflows to grow businesses or launch your agency.',
+        modules: [
+          'Website Structure, Keyword Research, On-Page & Technical SEO Ranking',
+          'Performance Marketing: Google Search/Display Ads & Meta (Instagram/FB) Ads',
+          'AI Content Creation, Prompt Engineering & Social Media Growth Systems',
+          'Google Analytics 4 (GA4), Conversion Tracking & Client Reporting'
+        ],
+        careers: ['Digital Marketing Executive', 'SEO & Performance Marketer', 'Social Media Manager', 'Growth Consultant']
+      },
+      {
+        id: 'mscit-office',
+        title: 'MS-CIT & Smart Office Automation',
+        category: 'foundation',
+        categoryLabel: 'Essential Digital Literacy',
+        duration: '2 Months',
+        level: 'School / 10th / 12th / Beginners',
+        projects: 'Practical Office Lab',
+        badge: 'Beginner Friendly',
+        icon: 'fa-computer',
+        tools: ['Windows 11', 'MS Word & PowerPoint', 'Excel Basics', 'Internet & Cyber Safety'],
+        summary: 'Build rock-solid computer confidence from day one. Master fast typing, official documentation, business presentations, email etiquette, and digital government services.',
+        modules: [
+          'Computer Fundamentals, Operating Systems, File Management & Fast Typing',
+          'Professional Letters, Resumes & Formatting in Microsoft Word',
+          'Impactful Business & College Presentations in Microsoft PowerPoint',
+          'Spreadsheet Essentials in Excel, Cloud Storage (Google Drive) & Cyber Hygiene'
+        ],
+        careers: ['Computer Operator', 'Back-Office Assistant', 'Data Entry Specialist', 'Front-Desk Coordinator']
+      },
+      {
+        id: 'c-cpp-java',
+        title: 'C, C++ & Core Java Programming',
+        category: 'development',
+        categoryLabel: 'Computer Science Core',
+        duration: '3 Months',
+        level: 'FY/SY/TY BSc IT, CS & Engineering',
+        projects: '3 Console & GUI Apps',
+        badge: 'University Aligned',
+        icon: 'fa-terminal',
+        tools: ['C Language', 'C++ OOPs', 'Core Java', 'Data Structures'],
+        summary: 'Strengthen your algorithmic thinking and Object-Oriented Programming foundation for college practical exams, hackathons, and campus placement coding rounds.',
+        modules: [
+          'C Programming: Pointers, Arrays, Structures, Functions & Memory Concepts',
+          'Object-Oriented Programming (OOP) with C++: Classes, Inheritance & Polymorphism',
+          'Core Java: Exception Handling, Collections Framework & Multithreading',
+          'Problem Solving, Logic Building & Technical Interview Coding Challenges'
+        ],
+        careers: ['Software Trainee', 'Java Developer Intern', 'Programming Logic Tutor', 'CS/IT Top Performer']
+      },
+      {
+        id: 'diploma-it-accounts',
+        title: '1-Year Diploma in Computer Applications',
+        category: 'foundation',
+        categoryLabel: 'Comprehensive Career Diploma',
+        duration: '12 Months',
+        level: '10th / 12th Pass Career Track',
+        projects: '8 Multi-Domain Projects',
+        badge: 'Best Value Combo',
+        icon: 'fa-award',
+        tools: ['MS Office + Adv Excel', 'Tally Prime + GST', 'Web Design', 'Graphic Design'],
+        summary: 'Our flagship all-in-one career diploma combining Office Automation, Tally Prime with GST, Web Designing, and Graphic Design for multi-skilled employability.',
+        modules: [
+          'Semester 1: Smart Office Automation, Advanced Excel & Corporate Communication',
+          'Semester 2: Complete Financial Accounting with Tally Prime, GST & Taxation',
+          'Semester 3: Graphic Designing (Photoshop/Canva) & Responsive Web Designing',
+          'Capstone Internship Project, Resume Building & Guaranteed Interview Drives'
+        ],
+        careers: ['Office & Accounts Manager', 'IT Coordinator', 'Junior Web & Graphic Executive', 'Multi-Skill Admin']
+      }
+    ];
+
+    /* Sample Certificate Verification Database */
+    const CERTIFICATE_RECORDS = {
+      'RCI-2026-101': {
+        studentName: 'Sneha Rajendra Parab',
+        course: 'Diploma in Tally Prime with GST & Advanced Excel',
+        grade: 'A+ (94.5% — Distinction)',
+        issueDate: '18 September 2026',
+        center: 'Ram Mandir Station, Goregaon West, Mumbai'
+      },
+      'RCI-2026-204': {
+        studentName: 'Aarav Nitin Kulkarni',
+        course: 'Full Stack Web Development (MERN Stack)',
+        grade: 'A+ (96.0% — Distinction)',
+        issueDate: '12 October 2026',
+        center: 'Ram Mandir Station, Goregaon West, Mumbai'
+      }
+    };
+
+    const INSTITUTE_WHATSAPP_NUMBER = '919820451290';
+
+    /* --------------------------------------------------------------------------
+       B. RENDER COURSE CARDS & CATEGORY FILTERING
+       -------------------------------------------------------------------------- */
+    const coursesGrid = document.getElementById('coursesGrid');
+    const noCoursesMessage = document.getElementById('noCoursesMessage');
+    const courseSearchInput = document.getElementById('courseSearchInput');
+    let activeCategory = 'all';
+
+    function renderCourses() {
+      const searchQuery = courseSearchInput.value.trim().toLowerCase();
+      const filtered = COURSES_DATA.filter(course => {
+        const matchesCategory = activeCategory === 'all' || course.category === activeCategory;
+        const matchesSearch =
+          course.title.toLowerCase().includes(searchQuery) ||
+          course.summary.toLowerCase().includes(searchQuery) ||
+          course.tools.some(t => t.toLowerCase().includes(searchQuery));
+        return matchesCategory && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        coursesGrid.innerHTML = '';
+        noCoursesMessage.classList.remove('hidden');
+        return;
+      }
+
+      noCoursesMessage.classList.add('hidden');
+      coursesGrid.innerHTML = filtered.map(course => `
+        <article class="rounded-3xl bg-white dark:bg-brandNavy-900 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-premium hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+          <div class="p-6 sm:p-7">
+            <!-- Top Badge & Duration -->
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-brandOrange-50 dark:bg-brandOrange-500/15 text-brandOrange-600 dark:text-brandOrange-400 text-xs font-extrabold">
+                ${course.badge}
+              </span>
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold text-brandNavy-700 dark:text-slate-300 bg-slate-100 dark:bg-brandNavy-800 px-3 py-1 rounded-full">
+                <i class="fa-regular fa-clock text-brandOrange-500"></i> ${course.duration}
+              </span>
+            </div>
+
+            <!-- Icon & Title -->
+            <div class="flex items-start gap-3.5 mb-3">
+              <div class="w-12 h-12 rounded-2xl bg-brandNavy-700 text-brandOrange-400 flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid ${course.icon}"></i>
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">${course.categoryLabel}</p>
+                <h3 class="text-lg sm:text-xl font-extrabold text-brandNavy-700 dark:text-white leading-snug">
+                  ${course.title}
+                </h3>
+              </div>
+            </div>
+
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+              ${course.summary}
+            </p>
+
+            <!-- Key Tools Pills -->
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              ${course.tools.map(tool => `
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-brandNavy-800 text-slate-700 dark:text-slate-200 text-xs font-medium">
+                  ${tool}
+                </span>
+              `).join('')}
+            </div>
+
+            <!-- Meta Info -->
+            <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+              <span><i class="fa-solid fa-folder-tree text-brandOrange-500 mr-1"></i> ${course.projects}</span>
+              <span class="font-semibold text-emerald-600 dark:text-emerald-400">EMI Available</span>
+            </div>
+          </div>
+
+          <!-- Card Action Footer -->
+          <div class="px-6 pb-6 pt-1 grid grid-cols-2 gap-2.5">
+            <button type="button" onclick="openSyllabusModal('${course.id}')"
+                    class="py-3 px-3 rounded-xl bg-brandNavy-700 hover:bg-brandNavy-800 text-white font-bold text-xs transition flex items-center justify-center gap-1.5">
+              <i class="fa-solid fa-book-open text-brandOrange-400"></i>
+              <span>View Syllabus</span>
+            </button>
+            <button type="button" onclick="enquireCourseWhatsApp('${course.title}')"
+                    class="py-3 px-3 rounded-xl border border-brandOrange-500 text-brandOrange-600 dark:text-brandOrange-400 hover:bg-brandOrange-500 hover:text-white font-bold text-xs transition flex items-center justify-center gap-1.5">
+              <i class="fa-brands fa-whatsapp text-sm"></i>
+              <span>Fee & Demo</span>
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Category Tab Click Events
+    document.querySelectorAll('.course-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.course-tab').forEach(btn => {
+          btn.classList.remove('active', 'bg-brandNavy-700', 'text-white', 'shadow-md');
+          btn.classList.add('bg-white', 'dark:bg-brandNavy-900', 'text-slate-700', 'dark:text-slate-200', 'border', 'border-slate-200', 'dark:border-slate-800');
+        });
+        tab.classList.add('active', 'bg-brandNavy-700', 'text-white', 'shadow-md');
+        tab.classList.remove('bg-white', 'dark:bg-brandNavy-900', 'text-slate-700', 'dark:text-slate-200', 'border', 'border-slate-200', 'dark:border-slate-800');
+
+        activeCategory = tab.getAttribute('data-category');
+        renderCourses();
+      });
+    });
+
+    courseSearchInput.addEventListener('input', renderCourses);
+
+    function resetCourseFilters() {
+      courseSearchInput.value = '';
+      activeCategory = 'all';
+      document.querySelector('.course-tab[data-category="all"]').click();
+    }
+
+    /* --------------------------------------------------------------------------
+       C. SYLLABUS MODAL, DEMO MODAL & LEGAL MODAL CONTROLLERS
+       -------------------------------------------------------------------------- */
+    function openSyllabusModal(courseId) {
+      const course = COURSES_DATA.find(c => c.id === courseId);
+      if (!course) return;
+
+      document.getElementById('syllabusModalBadge').textContent = `${course.categoryLabel} • ${course.duration}`;
+      document.getElementById('syllabusModalTitle').textContent = course.title;
+
+      document.getElementById('syllabusModalBody').innerHTML = `
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 p-4 rounded-2xl bg-slate-50 dark:bg-brandNavy-800/80 border border-slate-200/70 dark:border-slate-700">
+          <div>
+            <p class="text-[11px] uppercase font-bold text-slate-400">Duration</p>
+            <p class="font-bold text-brandNavy-700 dark:text-white">${course.duration}</p>
+          </div>
+          <div>
+            <p class="text-[11px] uppercase font-bold text-slate-400">Eligibility</p>
+            <p class="font-bold text-brandNavy-700 dark:text-white">${course.level}</p>
+          </div>
+          <div class="col-span-2 sm:col-span-1">
+            <p class="text-[11px] uppercase font-bold text-slate-400">Hands-On Work</p>
+            <p class="font-bold text-brandOrange-500">${course.projects}</p>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-extrabold text-brandNavy-700 dark:text-white text-base mb-2.5">Key Modules Covered:</h4>
+          <ul class="space-y-2">
+            ${course.modules.map((mod, idx) => `
+              <li class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-brandOrange-500/15 text-brandOrange-600 dark:text-brandOrange-400 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">${idx + 1}</span>
+                <span>${mod}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-extrabold text-brandNavy-700 dark:text-white text-base mb-2">Career Opportunities After Completion:</h4>
+          <div class="flex flex-wrap gap-2">
+            ${course.careers.map(role => `
+              <span class="px-3 py-1.5 rounded-xl bg-brandNavy-50 dark:bg-brandNavy-800 text-brandNavy-700 dark:text-brandOrange-300 text-xs font-bold">
+                <i class="fa-solid fa-briefcase mr-1"></i> ${role}
+              </span>
+            `).join('')}
+          </div>
+        </div>
+      `;
+
+      document.getElementById('syllabusModalDemoBtn').onclick = () => {
+        closeModal('syllabusModal');
+        openDemoModal(course.title);
+      };
+      document.getElementById('syllabusModalWaBtn').onclick = () => {
+        enquireCourseWhatsApp(course.title);
+      };
+
+      showModal('syllabusModal');
+    }
+
+    function openDemoModal(prefillCourse = 'Free Demo Class') {
+      const courseInput = document.getElementById('popupCourse');
+      if (courseInput) {
+        courseInput.value = prefillCourse;
+      }
+      showModal('demoModal');
+    }
+
+    function openLegalModal(type) {
+      const titleEl = document.getElementById('legalModalTitle');
+      const contentEl = document.getElementById('legalModalContent');
+      if (type === 'privacy') {
+        titleEl.textContent = 'Privacy Policy — Risers Computer Institute';
+        contentEl.innerHTML = `
+          <p><strong>1. Information Collection:</strong> Risers Computer Institute (Ram Mandir, Goregaon West, Mumbai) collects student contact information solely when voluntarily submitted through our demo booking, counseling, or admission forms.</p>
+          <p><strong>2. Purpose of Use:</strong> Your name, phone number, and course interest are used strictly to share course syllabi, batch timings, fee structures, and schedule your free demo session.</p>
+          <p><strong>3. Data Protection:</strong> We never sell, rent, or share student contact details with third-party marketing agencies.</p>
+        `;
+      } else {
+        titleEl.textContent = 'Terms & Academic Guidelines';
+        contentEl.innerHTML = `
+          <p><strong>1. Practical Lab Conduct:</strong> Students are allotted dedicated workstations during scheduled batch hours and additional practice slots at our Goregaon West center.</p>
+          <p><strong>2. Fee Installments & Certification:</strong> Monthly EMI schedules must be cleared on time. QR-verified certificates are awarded upon completing module assignments and final practical assessments.</p>
+        `;
+      }
+      showModal('legalModal');
+    }
+
+    function showModal(modalId) {
+      const modal = document.getElementById(modalId);
+      if (!modal) return;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal(modalId) {
+      const modal = document.getElementById(modalId);
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Close modals on backdrop click or Escape key
+    ['syllabusModal', 'demoModal', 'legalModal'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.addEventListener('click', e => {
+          if (e.target === el) closeModal(id);
+        });
+      }
+    });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeModal('syllabusModal');
+        closeModal('demoModal');
+        closeModal('legalModal');
+      }
+    });
+
+    /* --------------------------------------------------------------------------
+       D. CERTIFICATE VERIFICATION LOOKUP LOGIC
+       -------------------------------------------------------------------------- */
+    function fillSampleCert(sampleId) {
+      document.getElementById('certIdInput').value = sampleId;
+      verifyCertificateId(sampleId);
+    }
+
+    function verifyCertificateId(rawId) {
+      const id = rawId.trim().toUpperCase();
+      const resultBox = document.getElementById('certResultBox');
+
+      if (!id) {
+        showToast('Please enter a valid Certificate ID (e.g., RCI-2026-101).', true);
+        return;
+      }
+
+      const record = CERTIFICATE_RECORDS[id];
+      if (record) {
+        resultBox.innerHTML = `
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 text-xs font-extrabold">
+                <i class="fa-solid fa-circle-check"></i> VERIFIED AUTHENTIC CREDENTIAL
+              </span>
+              <span class="text-xs font-bold text-slate-400">${id}</span>
+            </div>
+            <h4 class="text-lg font-extrabold text-brandNavy-700 dark:text-white">${record.studentName}</h4>
+            <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-200"><strong>Program:</strong> ${record.course}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-600 dark:text-slate-300 pt-1">
+              <span><strong>Grade:</strong> ${record.grade}</span>
+              <span><strong>Issued:</strong> ${record.issueDate}</span>
+            </div>
+          </div>
+        `;
+      } else {
+        resultBox.innerHTML = `
+          <div class="flex items-start gap-3 text-amber-600 dark:text-amber-400 text-xs sm:text-sm">
+            <i class="fa-solid fa-triangle-exclamation text-lg mt-0.5"></i>
+            <div>
+              <p class="font-bold">Record "${id}" not found in public preview.</p>
+              <p class="text-slate-500 dark:text-slate-400 mt-0.5">Try sample IDs <strong>RCI-2026-101</strong> or <strong>RCI-2026-204</strong>, or contact our Ram Mandir office for manual verification.</p>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    document.getElementById('certVerifyForm').addEventListener('submit', e => {
+      e.preventDefault();
+      verifyCertificateId(document.getElementById('certIdInput').value);
+    });
+
+    /* --------------------------------------------------------------------------
+       E. FORMS & WHATSAPP INTEGRATION
+       -------------------------------------------------------------------------- */
+    function openWhatsAppWithText(message) {
+      const encoded = encodeURIComponent(message);
+      window.open(`https://wa.me/${INSTITUTE_WHATSAPP_NUMBER}?text=${encoded}`, '_blank', 'noopener,noreferrer');
+    }
+
+    function openQuickWhatsAppChat() {
+      openWhatsAppWithText('Hello Risers Computer Institute (Ram Mandir, Goregaon West)! I would like to know more about your courses, batch timings, and free demo class.');
+    }
+
+    function enquireCourseWhatsApp(courseTitle) {
+      openWhatsAppWithText(`Hello Risers Computer Institute! I am interested in "${courseTitle}" at your Ram Mandir, Goregaon West center. Please share the syllabus, fees, and next free demo batch timing.`);
+    }
+
+    // Hero Quick Counseling Form
+    document.getElementById('heroQuickForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('heroStudentName').value.trim();
+      const phone = document.getElementById('heroStudentPhone').value.trim();
+      const course = document.getElementById('heroCourseInterest').value;
+
+      if (!name || phone.replace(/\D/g, '').length < 10) {
+        showToast('Please enter your name and a valid 10-digit mobile number.', true);
+        return;
+      }
+
+      showToast(`Thank you, ${name}! Opening WhatsApp to confirm your free demo for ${course}.`);
+      setTimeout(() => {
+        openWhatsAppWithText(`Hello Risers Computer Institute! My name is ${name} (${phone}). I would like to book a Free Demo & get the fee brochure for: ${course}.`);
+      }, 650);
+      e.target.reset();
+    });
+
+    // Main Contact Section Form
+    document.getElementById('mainContactForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('contactName').value.trim();
+      const phone = document.getElementById('contactPhone').value.trim();
+      const course = document.getElementById('contactCourse').value;
+      const batch = document.getElementById('contactBatch').value;
+
+      if (!name || phone.replace(/\D/g, '').length < 10) {
+        showToast('Please enter your full name and a valid 10-digit phone number.', true);
+        return;
+      }
+
+      showToast(`Admission enquiry submitted for ${name}! Our Ram Mandir counselor will call you shortly regarding ${course} (${batch}).`);
+      e.target.reset();
+    });
+
+    function submitContactToWhatsApp() {
+      const name = document.getElementById('contactName').value.trim() || 'Prospective Student';
+      const phone = document.getElementById('contactPhone').value.trim();
+      const course = document.getElementById('contactCourse').value;
+      const batch = document.getElementById('contactBatch').value;
+      const notes = document.getElementById('contactMessage').value.trim();
+
+      const msg = `Hello Risers Computer Institute (Goregaon West)!\nName: ${name}${phone ? `\nPhone: ${phone}` : ''}\nCourse: ${course}\nPreferred Batch: ${batch}${notes ? `\nNote: ${notes}` : ''}\nPlease share demo & fee details.`;
+      openWhatsAppWithText(msg);
+    }
+
+    // Popup Demo Modal Form
+    document.getElementById('popupDemoForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('popupName').value.trim();
+      const phone = document.getElementById('popupPhone').value.trim();
+      const course = document.getElementById('popupCourse').value.trim();
+
+      if (!name || phone.replace(/\D/g, '').length < 10) {
+        showToast('Please enter your name and a valid 10-digit mobile number.', true);
+        return;
+      }
+
+      closeModal('demoModal');
+      showToast(`Free Demo Slot reserved for ${name}! Redirecting to WhatsApp confirmation...`);
+      setTimeout(() => {
+        openWhatsAppWithText(`Hello Risers Computer Institute! I want to confirm my Free Demo Class.\nName: ${name}\nPhone: ${phone}\nCourse/Slot: ${course}`);
+      }, 650);
+      e.target.reset();
+    });
+
+    /* --------------------------------------------------------------------------
+       F. TOAST NOTIFICATION HELPER
+       -------------------------------------------------------------------------- */
+    let toastTimer = null;
+    function showToast(message, isError = false) {
+      const toast = document.getElementById('toastNotification');
+      const toastMsg = document.getElementById('toastMessage');
+      const toastIcon = document.getElementById('toastIcon');
+
+      toastMsg.textContent = message;
+      toastIcon.className = isError
+        ? 'w-9 h-9 rounded-xl bg-rose-500 text-white flex items-center justify-center shrink-0'
+        : 'w-9 h-9 rounded-xl bg-brandOrange-500 text-white flex items-center justify-center shrink-0';
+      toastIcon.innerHTML = isError ? '<i class="fa-solid fa-exclamation"></i>' : '<i class="fa-solid fa-check"></i>';
+
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(hideToast, 5000);
+    }
+
+    function hideToast() {
+      document.getElementById('toastNotification').classList.add('hidden');
+    }
+
+    /* --------------------------------------------------------------------------
+       G. THEME TOGGLE, MOBILE DRAWER, FAQ ACCORDION, COUNTERS & SCROLL REVEAL
+       -------------------------------------------------------------------------- */
+    const htmlEl = document.documentElement;
+    const themeToggleBtn = document.getElementById('themeToggleBtn');
+    const themeIconSun = document.getElementById('themeIconSun');
+    const themeIconMoon = document.getElementById('themeIconMoon');
+
+    function syncThemeIcons() {
+      const isDark = htmlEl.classList.contains('dark');
+      themeIconSun.classList.toggle('hidden', !isDark);
+      themeIconMoon.classList.toggle('hidden', isDark);
+    }
+
+    // Respect saved user preference or default to crisp institutional Light Mode
+    if (localStorage.getItem('risers_theme') === 'dark') {
+      htmlEl.classList.add('dark');
+    }
+    syncThemeIcons();
+
+    themeToggleBtn.addEventListener('click', () => {
+      htmlEl.classList.toggle('dark');
+      localStorage.setItem('risers_theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+      syncThemeIcons();
+    });
+
+    // Mobile Navigation Drawer
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenuDrawer = document.getElementById('mobileMenuDrawer');
+    const mobileMenuIcon = document.getElementById('mobileMenuIcon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenuDrawer.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+      mobileMenuIcon.className = isHidden ? 'fa-solid fa-bars text-lg' : 'fa-solid fa-xmark text-lg';
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenuDrawer.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenuIcon.className = 'fa-solid fa-bars text-lg';
+      });
+    });
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const currentItem = trigger.parentElement;
+        const wasActive = currentItem.classList.contains('active');
+        document.querySelectorAll('.faq-item').forEach(item => item.classList.remove('active'));
+        if (!wasActive) {
+          currentItem.classList.add('active');
+        }
+      });
+    });
+
+    // Animated Counters & Scroll Reveal Observer
+    let countersStarted = false;
+    function runCounters() {
+      if (countersStarted) return;
+      countersStarted = true;
+      document.querySelectorAll('.counter').forEach(counter => {
+        const target = Number(counter.getAttribute('data-target'));
+        const duration = 1400;
+        const stepTime = 24;
+        const steps = Math.ceil(duration / stepTime);
+        const increment = target / steps;
+        let current = 0;
+
+        const timer = setInterval(() => {
+          current += increment;
+          if (current >= target) {
+            counter.textContent = target;
+            clearInterval(timer);
+          } else {
+            counter.textContent = Math.floor(current);
+          }
+        }, stepTime);
+      });
+    }
+
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          if (entry.target.querySelector('.counter') || entry.target.classList.contains('counter')) {
+            runCounters();
+          }
+        }
+      });
+    }, { threshold: 0.12 });
+
+    // Initialize Page on Load
+    window.addEventListener('DOMContentLoaded', () => {
+      renderCourses();
+
+      document.querySelectorAll('.reveal-on-scroll').forEach(el => revealObserver.observe(el));
+      const firstCounter = document.querySelector('.counter');
+      if (firstCounter) {
+        revealObserver.observe(firstCounter.closest('section'));
+      }
+
+      // Gentle non-intrusive welcome demo popup once per session after 12 seconds
+      if (!sessionStorage.getItem('risers_welcome_shown')) {
+        setTimeout(() => {
+          const anyModalOpen = ['syllabusModal', 'demoModal', 'legalModal'].some(id => !document.getElementById(id).classList.contains('hidden'));
+          if (!anyModalOpen) {
+            sessionStorage.setItem('risers_welcome_shown', '1');
+            openDemoModal('Free Demo Class (Ram Mandir Center)');
+          }
+        }, 12000);
+      }
+    });
+  </script>
+</body>
+</html>
